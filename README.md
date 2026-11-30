@@ -61,7 +61,7 @@ I spend about **1 hour daily** exploring new technologies, creating tutorials, a
 ---
 
 ## 📫 Connect with me
-📧 Email: [rtnandhinitee@gmail.com](mailto:rtnandhinitee@gmail.com)  
+📧 Email: [grtnandhinitee@gmail.com](mailto:rtnandhinitee@gmail.com)  
 
 ---
 
